@@ -13,5 +13,9 @@
     <PackageReference Include="OpenCvSharp4.Extensions" Version="4.14.0.20261127" />
     <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.14.0.20261127" />
   </ItemGroup>
-
+	<ItemGroup>
+		<None Update="Models\haarcascade_frontalface_default.xml">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
 </Project>
