@@ -56,6 +56,6 @@ OpenCvSharp kullanılarak geliştirilmiş, Haar Cascade ile yüz algılama ve hi
 
 ## Öğrenci
 
-**Ad Soyad:** ....................
+**Ad Soyad:** Esmanur Ulu
 
-**Öğrenci No:** ....................
+**Öğrenci No:** 250541132
