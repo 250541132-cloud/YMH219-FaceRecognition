@@ -44,7 +44,7 @@ OpenCvSharp kullanılarak geliştirilmiş, Haar Cascade ile yüz algılama ve hi
 
 **Model dosyası bulunamadığında kullanıcıya gösterilen hata:**
 
-![Hata mesajı](docs/ekran3.png)
+![Model dosyası bulunamadı hatası](docs/ekran3.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
@@ -52,10 +52,10 @@ OpenCvSharp kullanılarak geliştirilmiş, Haar Cascade ile yüz algılama ve hi
 - Haar Cascade yalnızca öne bakan yüzleri iyi algılar.
 - Güven yüzdesi bir benzerlik skorudur, olasılık değildir.
 - Eklenen örnek yüzler uygulamanın çalıştığı klasördeki `Samples` dizininde tutulur ve repoya dahil değildir; uygulama yeni bir bilgisayarda ilk açıldığında örnekleri yeniden eklemek gerekir.
-- Çalışma yalnızca ders kapsamında, yerel ve gönüllü/yapay zekâ üretimi örneklerle yapılmıştır.
+- Çalışma yalnızca ders kapsamında, yerel ve yapay zekâ üretimi örneklerle yapılmıştır.
 
 ## Öğrenci
 
-**Ad Soyad:** Esmanur Ulu
+**Ad Soyad:** ....................
 
-**Öğrenci No:** 250541132
+**Öğrenci No:** ....................
